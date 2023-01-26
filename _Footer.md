@@ -1,1 +1,1 @@
-https://github.com/ChanduArepalli
+[PyChanCalculator](https://github.com/ChanduArepalli/py-chan-calculator)
